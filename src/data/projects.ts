@@ -3,7 +3,7 @@ import linksapp from "../assets/linksapp.png";
 import movieapp from "../assets/movieapp.png";
 import shoppinglist from "../assets/shoppinglist.png";
 import tastygramapp from "../assets/tastygramapp.png";
-import weatherapp from "../assets/weatherapp.png";
+import weatherapp from "../assets/Weatherapp.png";
 
 export const projects = [
   {

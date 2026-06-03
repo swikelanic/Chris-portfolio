@@ -1,32 +1,63 @@
+import jobtrackerapp from "../assets/jobtrackerapp.png";
+import linksapp from "../assets/linksapp.png";
+import movieapp from "../assets/movieapp.png";
+import shoppinglist from "../assets/shoppinglist.png";
+import tastygramapp from "../assets/tastygramapp.png";
+import weatherapp from "../assets/weatherapp.png";
+
 export const projects = [
   {
-    title: "Train Scheduling System",
-    description:
-      "Java application that simulates train scheduling, route management, and time coordination using multithreading and OOP principles.",
-    tech: ["Java", "OOP", "Multithreading"],
+    id: 1,
+    title: "Job Tracker App",
+    description: "A React app for tracking jobs you applied for efficiently.",
+    image: jobtrackerapp,
+    github: "https://github.com/swikelanic/job-tracker",
+    demo: "https://job-tracker-tan-nu.vercel.app/",
+    tech: ["React", "TypeScript"]
   },
   {
-    title: "E-Hailing Bicycle Management System",
-    description:
-      "System that manages bicycle rentals, users, and availability tracking using arrays and object-oriented programming.",
-    tech: ["Java", "Arrays", "OOP"],
+    id: 2,
+    title: "Links App",
+    description: "A React app for searching and saving useful links.",
+    image: linksapp,
+    github: "https://github.com/swikelanic/links-vault",
+    demo: "https://links-vault-two.vercel.app/",
+    tech: ["React"]
   },
   {
-    title: "ClubHub",
-    description:
-      "Graph-based system used to manage club memberships, activities, and relationships between members.",
-    tech: ["C++", "Graphs", "Data Structures"],
+    id: 3,
+    title: "Movie App",
+    description: "A React app for browsing and viewing movies.",
+    image: movieapp,
+    github: "https://github.com/swikelanic/react-ui-challenge",
+    demo: "https://react-ui-challenge.vercel.app/",
+    tech: ["React"]
   },
   {
-    title: "Customer Support Ticketing System",
-    description:
-      "Linked list-based system for managing customer support tickets with priority handling and status tracking.",
-    tech: ["C++", "Linked Lists", "Data Structures"],
+    id: 4,
+    title: "Shopping List App",
+    description: "A React app that helps you manage shopping lists.",
+    image: shoppinglist,
+    github: "https://github.com/swikelanic/Shopping-List-App",
+    demo: "https://shopping-list-app-sepia.vercel.app/welcome",
+    tech: ["React"]
   },
   {
-    title: "Social Media Web App",
-    description:
-      "A simple social media platform with user profiles, posts, login system, and search functionality.",
-    tech: ["HTML", "CSS", "JavaScript"],
+    id: 5,
+    title: "TastyGram App",
+    description: "A recipe browsing and meal inspiration app.",
+    image: tastygramapp,
+    github: "https://github.com/swikelanic/tastygram",
+    demo: "https://tastygram-pearl.vercel.app/",
+    tech: ["React"]
   },
+  {
+    id: 6,
+    title: "Weather App",
+    description: "A React weather forecasting application.",
+    image: weatherapp,
+    github: "https://github.com/swikelanic/react-weather-app",
+    demo: "https://react-weather-app-pi-teal.vercel.app/",
+    tech: ["React"]
+  }
 ];

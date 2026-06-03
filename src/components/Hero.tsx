@@ -26,8 +26,9 @@ export default function Hero() {
         />
       </h3>
 
-      <p style={{ marginTop: "15px" }}>
-        I build software solutions and support IT systems.
+      <p style={{ marginTop: "15px", color: "#94a3b8", maxWidth: "600px" }}>
+        I build software solutions and support IT systems, focusing on clean
+        design, efficient code, and real-world problem solving.
       </p>
 
       <div className="buttons">
